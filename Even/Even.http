@@ -1,0 +1,6 @@
+@Even_HostAddress = http://localhost:5216
+
+GET {{Even_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
